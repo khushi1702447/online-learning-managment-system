@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" data-bs-spy="scroll" data-bs-target="#scrollspyMenu" data-bs-offset="70" tabindex="0">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Instructor Management (Enhanced)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body class="bg-light">
+
+    <!-- Scrollspy Navbar -->
+    <nav id="scrollspyMenu" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">👨‍🏫 Instructors</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarScroll">
+          <ul class="navbar-nav ms-auto nav-pills">
+            <li class="nav-item"><a class="nav-link" href="#registrations">Approvals</a></li>
+            <li class="nav-item"><a class="nav-link" href="#assign">Assign</a></li>
+            <li class="nav-item"><a class="nav-link" href="#performance">Performance</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-4">
+
+      <!-- Accordion -->
+      <div class="accordion" id="instructorAccordion">
+
+        <!-- Pending Registrations -->
+        <div class="accordion-item" id="registrations">
+          <h2 class="accordion-header">
+            <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+              📋 Pending Instructor Registrations
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#instructorAccordion">
+            <div class="accordion-body">
+              <ul class="list-group">
+                <li class="list-group-item d-flex align-items-center justify-content-between">
+                  <div class="d-flex align-items-center">
+                    <img src="https://via.placeholder.com/40" class="rounded-circle me-2">
+                    <div>
+                      <strong>Priya Sharma</strong><br><small>Web Development</small>
+                    </div>
+                  </div>
+                  <div class="btn-group">
+                    <button class="btn btn-sm btn-outline-primary">View</button>
+                    <button class="btn btn-sm btn-success">Approve</button>
+                    <button class="btn btn-sm btn-danger">Reject</button>
+                  </div>
+                </li>
+                <li class="list-group-item d-flex align-items-center justify-content-between">
+                  <div class="d-flex align-items-center">
+                    <img src="https://via.placeholder.com/40" class="rounded-circle me-2">
+                    <div>
+                      <strong>Rahul Verma</strong><br><small>Data Science</small>
+                    </div>
+                  </div>
+                  <div class="btn-group">
+                    <button class="btn btn-sm btn-outline-primary">View</button>
+                    <button class="btn btn-sm btn-success">Approve</button>
+                    <button class="btn btn-sm btn-danger">Reject</button>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Assign Instructors -->
+        <div class="accordion-item" id="assign">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+              🎯 Assign Instructors to Courses
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#instructorAccordion">
+            <div class="accordion-body">
+              <div class="dropdown mb-3">
+                <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">Select Instructor</button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Priya Sharma</a></li>
+                  <li><a class="dropdown-item" href="#">Rahul Verma</a></li>
+                </ul>
+              </div>
+              <div class="dropdown mb-3">
+                <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">Select Course</button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Web Technology</a></li>
+                  <li><a class="dropdown-item" href="#">Data Science Basics</a></li>
+                  <li><a class="dropdown-item" href="#">Machine Learning</a></li>
+                  <li><a class="dropdown-item" href="#">UI/UX Design</a></li>
+                </ul>
+              </div>
+              <button class="btn btn-primary">Assign Course</button>
+              <hr>
+              <h6>📌 Current Assignments</h6>
+              <ul class="list-group">
+                <li class="list-group-item">Priya Sharma → Web Technology</li>
+                <li class="list-group-item">Rahul Verma → Data Science Basics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Performance -->
+        <div class="accordion-item" id="performance">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+              📊 Instructor Performance
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#instructorAccordion">
+            <div class="accordion-body">
+              <div class="row">
+                <div class="col-md-6">
+                  <img src="https://via.placeholder.com/400x200" class="img-fluid rounded" alt="Performance Chart">
+                </div>
+                <div class="col-md-6">
+                  <ul class="list-group">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      Priya Sharma
+                      <span class="badge bg-primary rounded-pill">87% Completion</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      Rahul Verma
+                      <span class="badge bg-success rounded-pill">82% Completion</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist
